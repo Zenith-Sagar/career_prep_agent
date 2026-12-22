@@ -33,16 +33,16 @@ flowchart LR
 
 LangGraph connects the four steps into one agent (`graph.py`), and Streamlit is the screen
 (`app.py`). Uploaded resumes are read in memory and never stored.
-
+<!--
 ## What I added
-
+-->
 <!-- Your Level-up feature: what it does and why. -->
 
 ## Run it yourself
 
 ```
-git clone https://github.com/YOUR-NAME/career-prep-agent
-cd career-prep-agent
+git clone https://github.com/Zenith-Sagar/career_prep_agent
+cd career_prep_agent
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 python -m pip install -r requirements.txt
