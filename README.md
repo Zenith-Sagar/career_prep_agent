@@ -5,6 +5,7 @@ resume line by line, and gives you a match score with proof, a 7-day preparation
 5 likely interview questions and a message for the recruiter.
 
 **Live demo:** https://career_prep_agent.streamlit.app
+
 **Built with:** LangGraph · LangChain · Groq · Tavily · ChromaDB · Streamlit
 
 ![Screenshot of the app](screenshot.png) <!-- add a screenshot called screenshot.png -->
